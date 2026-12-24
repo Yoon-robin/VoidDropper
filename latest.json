@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://github.com/Yoon-robin/VoidDropper/releases/latest",
-  "zip": "https://github.com/Yoon-robin/VoidDropper/releases/download/v1.0.3/VoidDropper-1.0.3.zip",
-  "notes": "시험용 판"
+  "package": "https://github.com/Yoon-robin/VoidDropper/releases/download/v1.0.4/VoidDropper-1.0.4.zip",
+  "notes": "메뉴로 돌아온 뒤 Start 에서 헛돌던 문제, 업데이트하면 앱이 사라지던 문제, 실행 중 숫자가 안 맞던 문제를 고쳤습니다. 1.0.3 이하는 이번 한 번만 zip 을 직접 받아 덮어써 주세요."
 }
